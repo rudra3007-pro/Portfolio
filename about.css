@@ -1,0 +1,121 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    body {
+      background: #05010d;
+      color: #eaeaff;
+      overflow-x: hidden;
+    }
+
+    /* BACKGROUND GLOW */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(0,245,212,0.12), transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(255,78,205,0.12), transparent 40%);
+      z-index: -1;
+    }
+
+    /* NAV */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      background: rgba(5, 1, 13, 0.7);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #00f5d4;
+    }
+
+    .nav a {
+      margin-left: 24px;
+      color: #c9c9ff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .nav a:hover {
+      color: #ff4ecd;
+    }
+
+    /* CONTAINER */
+    .about-container {
+      max-width: 1000px;
+      margin: 90px auto;
+      padding: 0 8%;
+    }
+
+    /* TITLE */
+    .about-title {
+      font-size: 3.8rem;
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 60px;
+      background: linear-gradient(90deg, #00f5d4, #ff4ecd);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 35px rgba(0,245,212,0.35);
+    }
+
+    /* BLOCK */
+    .block {
+      margin-bottom: 55px;
+      padding-left: 22px;
+      border-left: 3px solid #ff4ecd;
+      animation: fadeUp 0.8s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .block h2 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: #00f5d4;
+    }
+
+    .block p {
+      font-size: 1.05rem;
+      color: #c9c9ff;
+      line-height: 1.8;
+    }
+
+    .block ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .block li {
+      margin-bottom: 12px;
+      font-size: 1.05rem;
+      color: #eaeaff;
+    }
+
+    footer {
+      margin-top: 90px;
+      padding: 40px;
+      text-align: center;
+      background: rgba(0,0,0,0.45);
+      color: #b8b8ff;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .about-title { font-size: 2.6rem; }
+      .block h2 { font-size: 1.6rem; }
+      .block p, .block li { font-size: 0.95rem; }
+    }

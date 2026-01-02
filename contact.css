@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  background: #05010d;
+  color: #eaeaff;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND GLOW */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,245,212,0.12), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,78,205,0.12), transparent 40%);
+  z-index: -1;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: rgba(5, 1, 13, 0.7);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #00f5d4;
+}
+
+.nav a {
+  margin-left: 24px;
+  color: #c9c9ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: #ff4ecd;
+}
+
+/* MAIN CONTAINER */
+.contact-container {
+  max-width: 900px;
+  margin: 90px auto;
+  padding: 0 8%;
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 3.4rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #00f5d4, #ff4ecd);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 35px rgba(0,245,212,0.35);
+}
+
+/* CONTACT CARD */
+.contact-card {
+  margin-bottom: 28px;
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    rgba(0,245,212,0.15),
+    rgba(255,78,205,0.1)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 35px rgba(0,245,212,0.45);
+}
+
+/* TEXT */
+.label {
+  display: block;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  color: #b8b8ff;
+  margin-bottom: 6px;
+}
+
+.value {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #eaeaff;
+}
+
+.link {
+  color: #00f5d4;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.link:hover {
+  border-color: #00f5d4;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 80px;
+  padding: 40px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.45);
+  color: #b8b8ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 2.4rem;
+  }
+
+  .value {
+    font-size: 1rem;
+  }
+}
